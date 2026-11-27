@@ -67,7 +67,20 @@ nav{
     object-fit:contain;
     background:white;
     border-radius:24px;
-    padding:40px;
+    padding:30px;
+}
+
+.logo-dmx{
+    padding:0px;
+    object-fit:cover;
+}
+
+.logo-ilitch{
+    padding:35px;
+}
+
+.logo-3dc{
+    padding:65px;
 }
 
 .nav-links{
@@ -170,6 +183,32 @@ section{
   grid-template-columns:repeat(3,1fr);
   gap:24px;
   margin-bottom:50px;
+}
+
+.leadership-gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:24px;
+margin:40px 0;
+}
+ 
+.leadership-gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:24px;
+}
+ 
+.leadership-content{
+max-width:900px;
+margin:auto;
+}
+ 
+.leadership-content p{
+text-align:center;
+color:var(--muted);
+font-size:1.1rem;
+line-height:1.9;
 }
 
 .story-gallery img{
@@ -292,18 +331,7 @@ footer{
   .story-gallery img{
     height:300px;
   }
-.leadership-gallery{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:24px;
-    margin:30px 0;
+  .leadership-gallery{
+    grid-template-columns:1fr;
 }
-
-.leadership-gallery img{
-    width:100%;
-    height:320px;
-    object-fit:cover;
-    border-radius:24px;
-}
-
 }
