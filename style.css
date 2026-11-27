@@ -80,10 +80,10 @@ nav{
 }
 
 .hero{
-  min-height:85vh;
+  min-height:100vh;
   display:flex;
   align-items:center;
-  padding-top:75px;
+  padding-top:90px;
 }
 
 .hero-grid{
