@@ -210,12 +210,15 @@ margin:40px 0;
 }
 
 .story-content{
-  max-width:900px;
-  margin:auto;
+  max-width:780px;
+  margin:0 auto;
+  text-align:center;
 }
 
 .story-content p{
-  text-align:center;
+  color:var(--muted);
+  font-size:1.1rem;
+  line-height:1.9;
 }
 
 /* IMPACT */
