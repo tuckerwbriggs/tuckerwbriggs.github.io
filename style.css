@@ -184,6 +184,8 @@ margin:40px 0;
     height:320px;
     object-fit:cover;
     border-radius:32px;
+  .leadership-gallery img{
+    border:5px solid red !important;
 }
  
 .leadership-content{
