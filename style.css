@@ -360,4 +360,33 @@ footer{
   .leadership-gallery{
     grid-template-columns:1fr;
 }
+
+@media(max-width:900px){
+
+    .menu-toggle{
+        display:block;
+        background:none;
+        border:none;
+        color:white;
+        font-size:2rem;
+        cursor:pointer;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:var(--surface);
+        flex-direction:column;
+        padding:20px;
+        gap:20px;
+        text-align:center;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
 }
