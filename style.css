@@ -216,6 +216,12 @@ margin:40px 0;
   line-height:1.9;
 }
 
+.linkedin-btn{
+    background:#0A66C2;
+    border:none;
+    color:white;
+}
+
 /* EXPERIENCE */
 
 .experience{
