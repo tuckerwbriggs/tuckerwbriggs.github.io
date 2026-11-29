@@ -172,10 +172,6 @@ section{
   margin-bottom:50px;
 }
 
-.story-spacing{
-    margin-top:32px;
-}
-
 .leadership-gallery{
 display:grid;
 grid-template-columns:repeat(3,1fr);
