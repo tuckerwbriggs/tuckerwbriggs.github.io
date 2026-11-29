@@ -193,14 +193,14 @@ margin:40px 0;
  
 .leadership-content{
     max-width:780px;
-    margin:auto;
+    margin:0 auto;
+    text-align:center;
 }
- 
+
 .leadership-content p{
-text-align:center;
-color:var(--muted);
-font-size:1.1rem;
-line-height:1.9;
+    color:var(--muted);
+    font-size:1.1rem;
+    line-height:1.9;
 }
 
 .story-gallery img{
