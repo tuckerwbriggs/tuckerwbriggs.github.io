@@ -326,12 +326,24 @@ footer{
     grid-template-columns:1fr;
   }
 
+  .project-layout{
+    grid-template-columns:1fr;
+  }
+
+  .logo-image{
+    height:220px;
+  }
+
   .hero h1{
-    font-size:3rem;
+    font-size:2.8rem;
   }
 
   .hero-image img{
-    height:450px;
+    height:350px;
+  }
+
+  .nav-links{
+    gap:15px;
   }
 
   .impact{
