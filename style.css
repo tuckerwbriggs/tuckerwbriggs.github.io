@@ -325,11 +325,6 @@ footer{
 
 @media(max-width:900px){
 
-  .hero-grid,
-  .experience-item{
-    grid-template-columns:1fr;
-  }
-
   .project-layout{
     grid-template-columns:1fr;
   }
@@ -342,6 +337,24 @@ footer{
     font-size:2.8rem;
   }
 
+@media(max-width:900px){
+
+  .hero-grid,
+  .experience-item{
+    grid-template-columns:1fr;
+  }
+
+  .hero-text{
+      order:2;
+  }
+
+  .hero-image{
+      order:1;
+  }
+
+}
+
+  
   .hero-image img{
     height:350px;
   }
