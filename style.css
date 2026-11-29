@@ -317,6 +317,10 @@ footer{
   color:var(--muted);
 }
 
+.menu-toggle{
+    display:none;
+}
+
 /* MOBILE */
 
 @media(max-width:900px){
