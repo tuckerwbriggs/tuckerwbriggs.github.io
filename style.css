@@ -248,8 +248,8 @@ line-height:1.9;
 
 .experience-item{
   display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:50px;
+  grid-template-columns:.85fr 1.15fr;
+  gap:80px;
   align-items:center;
   margin-top:30px;
 }
