@@ -89,8 +89,11 @@ function changeSlide(group, direction) {
             <img src="${file}">
         `;
     }
+}
 
-    const menuToggle = document.querySelector('.menu-toggle');
+/* HAMBURGER MENU */
+
+const menuToggle = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 
 menuToggle.addEventListener('click', () => {
@@ -102,4 +105,3 @@ document.querySelectorAll('.nav-links a').forEach(link => {
         navLinks.classList.remove('active');
     });
 });
-}
