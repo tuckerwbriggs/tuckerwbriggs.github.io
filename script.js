@@ -1,4 +1,5 @@
 const galleries = {
+
     education: [
         "graduation.jpg",
         "IMG_2921.mov",
@@ -15,16 +16,42 @@ const galleries = {
 
     mechanix: [
         "mechanix.jpg",
-        "AA6262DA-3C24-4598-961D-614FF3D84DD5.mov",
+        "DMX Show Oper 2025 v2 (1).mov",
         "dmxsigning.jpg",
         "dmxfire.jpg"
+    ],
+
+    triathlon: [
+        "triathlon.jpg",
+        "AQOR2SK22jMqRks5FH0p8KXt-idGiIfDfRzQbQD-jpjgLTRSLQy1nwXvO2oP0q-PjXWQJBKYTCaMX-kBH22FP96dopCT2RhZORNgwWpSxdGj6w.mp4",
+        "swim.jpg",
+        "champs.jpg"
+    ],
+
+    belleisle: [
+        "belleisle.jpg",
+        "IMG_1373.mov",
+        "doug.jpg",
+        "highfive.jpg"
+    ],
+
+    coaching: [
+        "coaching.jpg",
+        "C8647768-E011-4BCB-A8B4-FBF0CE08D177.mov",
+        "mustache.jpg",
+        "farms.jpg"
     ]
+
 };
 
 const currentSlides = {
     education: 0,
     sports: 0,
-    mechanix: 0
+    mechanix: 0,
+
+    triathlon: 0,
+    belleisle: 0,
+    coaching: 0
 };
 
 function changeSlide(group, direction) {
