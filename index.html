@@ -95,11 +95,56 @@ Supporting unforgettable sports, entertainment, and live event experiences throu
         
 <div class="story-gallery">
 
-    <img src="graduation.jpg" alt="Michigan State Graduation">
+    <!-- Education -->
+    <div class="story-card">
 
-    <img src="redwings.jpg" alt="Detroit Sports">
+        <button class="carousel-btn prev" onclick="changeSlide('education', -1)">
+            ❮
+        </button>
 
-    <img src="mechanix.jpg" alt="Detroit Mechanix">
+        <div class="carousel-slide">
+            <img id="education-slide" src="graduation.jpg">
+        </div>
+
+        <button class="carousel-btn next" onclick="changeSlide('education', 1)">
+            ❯
+        </button>
+
+    </div>
+
+    <!-- Sports -->
+    <div class="story-card">
+
+        <button class="carousel-btn prev" onclick="changeSlide('sports', -1)">
+            ❮
+        </button>
+
+        <div class="carousel-slide">
+            <img id="sports-slide" src="redwings.jpg">
+        </div>
+
+        <button class="carousel-btn next" onclick="changeSlide('sports', 1)">
+            ❯
+        </button>
+
+    </div>
+
+    <!-- Mechanix -->
+    <div class="story-card">
+
+        <button class="carousel-btn prev" onclick="changeSlide('mechanix', -1)">
+            ❮
+        </button>
+
+        <div class="carousel-slide">
+            <img id="mechanix-slide" src="mechanix.jpg">
+        </div>
+
+        <button class="carousel-btn next" onclick="changeSlide('mechanix', 1)">
+            ❯
+        </button>
+
+    </div>
 
 </div>
 
