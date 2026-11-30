@@ -23,7 +23,7 @@ const galleries = {
 
     triathlon: [
         "triathlon.jpg",
-        "AQOR2SK22jMqRks5FH0p8KXt-idGiIfDfRzQbQD-jpjgLTRSLQy1nwXvO2oP0q-PjXWQJBKYTCaMX-kBH22FP96dopCT2RhZORNgwWpSxdGj6w.mp4",
+        "C8647768-E011-4BCB-A8B4-FBF0CE08D177.mov",
         "swim.jpg",
         "champs.jpg"
     ],
@@ -37,7 +37,7 @@ const galleries = {
 
     coaching: [
         "coaching.jpg",
-        "C8647768-E011-4BCB-A8B4-FBF0CE08D177.mov",
+        "AQOR2SK22jMqRks5FH0p8KXt-idGiIfDfRzQbQD-jpjgLTRSLQy1nwXvO2oP0q-PjXWQJBKYTCaMX-kBH22FP96dopCT2RhZORNgwWpSxdGj6w.mp4",
         "mustache.jpg",
         "farms.jpg"
     ]
