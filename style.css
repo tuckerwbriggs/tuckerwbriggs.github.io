@@ -300,6 +300,17 @@ border-radius:24px;
   line-height:1.9;
 }
 
+.experience-text ul{
+    color:var(--muted);
+    padding-left:24px;
+    margin-top:15px;
+}
+
+.experience-text li{
+    margin-bottom:14px;
+    line-height:1.8;
+}
+
 video{
     width:100%;
     border-radius:2px;
