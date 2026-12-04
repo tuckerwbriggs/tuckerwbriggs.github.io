@@ -90,18 +90,15 @@ nav{
 
 .hero-grid{
   display:grid;
-  grid-template-columns:1.5fr .5fr;
+  grid-template-columns:1.1fr .9fr;
   gap:60px;
   align-items:center;
 }
 
 .hero-image img{
-  .hero-image img{
   width:100%;
-  max-width:350px;
-  height:450px;
+  height:650px;
   object-fit:cover;
-  margin-left:auto;
   border-radius:24px;
   box-shadow:0 20px 60px rgba(0,0,0,.4);
 }
@@ -126,60 +123,6 @@ nav{
   font-size:1.1rem;
   color:var(--muted);
   margin-bottom:30px;
-}
-
-.hero-positioning{
-    font-size:1.15rem;
-    color:var(--muted);
-    max-width:700px;
-    margin-bottom:18px;
-}
-
-.hero-location{
-    font-size:1rem;
-    font-weight:600;
-    color:white;
-    margin-bottom:25px;
-}
-
-.hero-logos{
-    display:flex;
-    gap:24px;
-    align-items:center;
-    margin-bottom:30px;
-}
-
-.hero-logos img{
-    height:55px;
-    width:auto;
-    object-fit:contain;
-}
-
-.hero-stats{
-    display:flex;
-    gap:20px;
-    flex-wrap:wrap;
-    margin-bottom:30px;
-}
-
-.stat-card{
-    background:rgba(255,255,255,.05);
-    border-radius:16px;
-    padding:16px 20px;
-    min-width:160px;
-}
-
-.stat-card span{
-    display:block;
-    font-size:2rem;
-    font-weight:800;
-    color:white;
-}
-
-.stat-card p{
-    margin:0;
-    font-size:.95rem;
-    color:var(--muted);
 }
 
 .buttons{
